@@ -1,0 +1,27 @@
+# Python bytecode / cache dirs
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+.venv/
+venv/
+
+# Local environment variables
+.env
+
+# macOS metadata
+.DS_Store
+
+# IDE settings
+.vscode/
+.idea/
+
+# Packaging
+dist/
+build/
+*.egg-info/
+
+# Logs
+*.log
